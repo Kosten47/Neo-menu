@@ -1,21 +1,22 @@
 Copyright (c) 2026 Kosten47. All rights reserved.
 
-END-USER LICENSE AGREEMENT FOR Neo-menu
+END-USER LICENSE AGREEMENT FOR Neo menu
 
 1. GRANT OF LICENSE
-Neo-menu is licensed, not sold. You are granted a free, non-exclusive,
-non-transferable, revocable license to download, install and use Neo-menu
+Neo menu is licensed, not sold. You are granted a free, non-exclusive,
+non-transferable, revocable license to download, install and use Neo menu
 for personal, non-commercial purposes. You may show and use it in monetized
 content you create (live streams, YouTube videos and other digital content),
 provided you do not sell, paywall or bundle the software itself.
 
 2. RESTRICTIONS
 You may NOT:
-- Claim authorship, ownership or credit for creating Neo-menu, or remove,
-  hide or alter the license, credits or the Neo-menu title.
-- Hex-edit, patch, rebrand, repackage or modify Neo-menu to pass it off as
+- Claim authorship, ownership or credit for creating Neo menu, or remove,
+  hide or alter the license, the credits or the in-game "Neo menu by Kosten47"
+  title.
+- Hex-edit, patch, rebrand, repackage or modify Neo menu to pass it off as
   your own work or another project.
-- Sell, rent, paywall or bundle Neo-menu (or a modified version) in paid
+- Sell, rent, paywall or bundle Neo menu (or a modified version) in paid
   services, paid mod packs or paid recovery services.
 - Redistribute, re-upload, mirror or share ANY file of this release
   (skygiants_mod.sprx, skygiants_menu.sprx, SkyGiantsEbootTool.exe)
@@ -25,7 +26,7 @@ You may NOT:
   applicable law expressly permits it.
 
 3. ATTRIBUTION (OPTIONAL)
-While not strictly required for casual use, if you feature Neo-menu
+While not strictly required for casual use, if you feature Neo menu
 prominently in a video or stream, linking back to the official GitHub
 repository is appreciated.
 
@@ -34,13 +35,13 @@ You must own a legal copy of Skylanders Giants (BLES01689). This release
 contains no game files; the EBOOT tool only patches your own copy.
 
 5. NO AFFILIATION
-Neo-menu is not affiliated with, endorsed by or sponsored by Activision
+Neo menu is not affiliated with, endorsed by or sponsored by Activision
 Publishing, Inc. or Sony Interactive Entertainment. All trademarks belong
 to their respective owners.
 
 6. TERMINATION
 This license terminates automatically if you breach any of its terms.
-Upon termination you must stop using Neo-menu and delete all copies.
+Upon termination you must stop using Neo menu and delete all copies.
 
 7. DISCLAIMER OF WARRANTY
 THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
