@@ -1,3 +1,5 @@
+<img width="300" height="169" alt="skylanders (1)" src="https://github.com/user-attachments/assets/351a4fa1-e345-4f0a-9b88-4a89b00716d6" />
+
 # Neo-menu
 A mod menu for Skylanders Giants on PS3.
 
